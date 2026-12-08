@@ -1,10 +1,8 @@
-- 👋 Hi, I’m @BayJac
-- 👀 I’m interested in programming languages
-- 🌱 I’m currently learning Java Graphics Interfaces
-- 💞️ I’m looking to collaborate with developers professionels as well as like newbies
-- 📫 There is my email : bjacoguy@gmail.com
+- 👋 Hi, I'm @BayJac, a Cybersecurity Master's student.
+- 👀 I'm interested in Offensive Security, Systems & Networks, Artificial Intelligence and Software Development.
+- 🌱 I'm currently developing my skills in Pentesting, Reverse Engineering, Cyber Defense and AI Agents.
+- 🛠️ I'm working on secure infrastructures, cybersecurity tools and local AI solutions.
+- 💞️ I'm looking to collaborate on open-source, cybersecurity and AI projects.
+- 📫 Reach me at [bjacoguy@gmail.com](mailto\:bjacoguy@gmail.com).
 
-<!---
-BayJac/BayJac is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+**Break. Understand. Build. Secure.**
